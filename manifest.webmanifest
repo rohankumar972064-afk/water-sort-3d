@@ -1,0 +1,9 @@
+{
+  "name": "Water Sort 3D Advanced",
+  "short_name": "Water Sort",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#081326",
+  "theme_color": "#081326",
+  "icons": []
+}

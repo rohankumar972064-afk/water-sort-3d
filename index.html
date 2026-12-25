@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#081326"><title>Water Sort 3D - Advanced</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header><div><small>PUZZLE GAME</small><h1>Water Sort <span>3D</span></h1></div><div class="coins">🪙 <b id="coins">500</b></div></header>
+<div class="topline"><span id="levelLabel">LEVEL 1 / 100</span><span id="moves">Moves: 0</span><button id="soundBtn" class="mini">🔊</button></div>
+<div class="progress"><i id="progress"></i></div>
+<section class="board-wrap"><div id="board" class="board" aria-label="Puzzle bottles"></div></section>
+<div class="actions">
+<button id="undoBtn">↶<small>Undo</small></button><button id="hintBtn">💡<small>Hint · 30</small></button><button id="addBtn">＋<small>Tube · 80</small></button><button id="restartBtn">⟳<small>Restart</small></button>
+</div>
+<div class="secondary"><button id="dailyBtn">🎁 Daily reward</button><button id="shopBtn">🛍️ Coin shop</button><button id="levelsBtn">▦ Levels</button></div>
+<div id="adBanner" class="ad-banner">ADVERTISEMENT · BANNER AD SPACE</div>
+<div id="message" class="message">Tap a bottle, then tap another bottle to pour.</div>
+</div>
+<div id="modal" class="modal hidden"><div class="dialog"><button class="close" id="closeModal">✕</button><div id="modalContent"></div></div></div>
+<script src="game.js"></script>
+</body></html>
